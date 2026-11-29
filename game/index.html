@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topple Yard — Physics Sandbox</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1c2733; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; font-family: sans-serif; }
+  #game { width: 1280px; max-width: 100vw; height: auto; display: block; background: #dceffb; cursor: crosshair; }
+  #hint { color: #c8d4de; font-size: 14px; margin: 10px 0 0; text-align: center; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p id="hint">Drag beams, planks and ropes · click to drop wheels, balls, crates and bombs · Space run / pause · G gravity · W wind · C clear · R rotate · N next level</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
